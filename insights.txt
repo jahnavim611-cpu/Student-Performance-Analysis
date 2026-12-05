@@ -1,0 +1,11 @@
+STUDENT PERFORMANCE INSIGHTS
+
+1. SQL has the highest average score at 78.08.
+2. Python has the lowest average score at 76.50.
+3. DBMS has an average score of 77.00.
+4. The difference between the highest and lowest
+   subject averages is 1.58 marks.
+
+CONCLUSION:
+Student performance is fairly consistent across
+all three subjects.

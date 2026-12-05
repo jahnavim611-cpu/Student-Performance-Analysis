@@ -1,0 +1,29 @@
+STUDENT PERFORMANCE ANALYSIS
+==================================
+Number of students: 12
+
+Average score by subject:
+- PYTHON: 76.50
+- SQL: 78.08
+- DBMS: 77.00
+
+Student averages (highest first):
+- Ananya: 93.33
+- Diya: 91.67
+- Ira: 91.00
+- Sara: 87.33
+- Meera: 83.67
+- Aditi: 82.33
+- Aarav: 78.33
+- Rohan: 72.00
+- Arjun: 68.67
+- Ishaan: 67.67
+- Kabir: 58.00
+- Vihaan: 52.33
+
+Students with average score >= 60: 10/12
+Students with average score < 60: 2/12
+
+Average attendance: 87.17%
+
+Note: This is a small fictional sample. It cannot establish that attendance causes higher scores.
